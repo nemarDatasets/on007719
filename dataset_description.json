@@ -4,7 +4,9 @@
   "License": "CC0",
   "DatasetType": "raw",
   "Authors": [
-    "Enter author names here"
+    "Emilia Butters",
+    "Gemma Bale",
+    "John O'Brien"
   ],
   "Acknowledgements": "Enter acknowledgements here (e.g., funding sources, institutions).",
   "HowToAcknowledge": "Provide details on how to cite or acknowledge this dataset.",
@@ -13,15 +15,16 @@
     "Enter funding details here, if applicable."
   ],
   "EthicsApprovals": [
-    "Enter ethics approval details here, if applicable."
+    "This study was approved by Wales Research Ethics Committee."
   ],
   "ReferencesAndLinks": [
-    "Enter references or related links here, if applicable."
+    "https://doi.org/10.18112/openneuro.ds007719.v1.0.0",
+    "https://doi.org/10.1162/imag.a.1208"
   ],
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds007719.v1.0.0"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
