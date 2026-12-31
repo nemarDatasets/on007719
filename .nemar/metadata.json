@@ -1,31 +1,46 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Cambridge_data_resting",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from the Cambridge_data_resting dataset, originally deposited on OpenNeuro (ds007719) by Emilia Butters and mirrored on NEMAR. The dataset is organized according to BIDS and contains 66 files (about 8.62 GB) of continuous fNIRS data in SNIRF format, with accompanying JSON and TSV sidecar files describing channels, optodes, and events. Detailed information on participants, acquisition hardware, and experimental protocol is not provided in the available documentation.",
+  "description": "Resting-state high-density diffuse optical tomography (functional near-infrared spectroscopy) recordings of 65 participants, each with a 5-minute resting-state session acquired with the LUMO system at 12.5 Hz. The data are organized in BIDS with SNIRF files and events files. They were collected in a study of brain network changes in Alzheimer's disease and mild cognitive impairment.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
-    "Enter author names here": {}
+    "Enter author names here": {},
+    "Emilia Butters": {
+      "orcid": "0000-0003-4409-8284",
+      "affiliations": [
+        {
+          "name": "Department of Engineering, University of Cambridge, Cambridge, United Kingdom"
+        },
+        {
+          "name": "Department of Psychiatry, University of Cambridge School of Clinical Medicine, Cambridge, United Kingdom"
+        }
+      ]
+    },
+    "Gemma Bale": {},
+    "John O'Brien": {}
   },
   "keywords": [
     {
-      "term": "resting state"
-    },
-    {
-      "term": "fNIRS"
+      "term": "diffuse optical tomography"
     },
     {
       "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "SNIRF"
+      "term": "resting state"
     },
     {
-      "term": "hemodynamics"
+      "term": "Alzheimer Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000544"
     },
     {
-      "term": "neuroimaging"
+      "term": "mild cognitive impairment"
+    },
+    {
+      "term": "brain networks"
     }
   ],
   "related_identifiers": [
@@ -43,11 +58,29 @@
       "identifier": "https://nemar.org/dataset/on007719",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1162/imag.a.1208",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
     {
       "funder_name": "Enter funding details here, if applicable."
+    },
+    {
+      "funder_name": "Gianna Angelopoulos Programme for Science and Technology Innovation"
+    },
+    {
+      "funder_name": "Isaac Newton Trust"
+    },
+    {
+      "funder_name": "Cambridge NeuroWorks Fellowship"
+    },
+    {
+      "funder_name": "Alzheimer's Society",
+      "award_title": "Clinical Research Fellowship"
     }
   ],
   "resource_type_general": "Dataset",
@@ -65,5 +98,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "99ed68a2de0821d422771e78000bbecc8cc702d61430de5e98bf452f7295327f"
+  "methods_description": "Five-minute resting-state recordings acquired with a LUMO high-density diffuse optical tomography system (Gowerlabs Ltd., London, UK) sampled at 12.5 Hz. Ethical approval was granted by the Wales Research Ethics Committee.",
+  "source_hash": "1bf5ba316f2df90e647ab84b8f1ea9a9ccc020bb4c2d14b0e4882eeede96f50e"
 }
